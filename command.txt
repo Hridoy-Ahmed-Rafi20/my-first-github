@@ -1,8 +1,8 @@
 echo # my-first-github  README.md // did created README file so  ignore it for now
 
 git init  // one time each project to start need comman : git init
-git add . // every time to add need command : git add .
+git add . // after modified anything  every time need to add need command : git add .
 git commit -m first commit  // after modified every time have to commit
 git branch -M main
-git remote add origin httpsgithub.comHridoy-Ahmed-Rafi20my-first-github.git
+git remote add origin httpsgithub.comHridoy-Ahmed-Rafi20my-first-github.git  // one time each project need this command to link up with git repository
 git push -u origin main
